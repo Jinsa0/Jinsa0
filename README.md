@@ -1,136 +1,73 @@
-<h1 align="center">Hi 👋, I'm Akrix0</h1>
-<h3 align="center">Fullstack Web Developer from Ukraine</h3>
+<div align="center">
+  <h1>Hi 👋, I'm Roman (Jinsa0)</h1>
+  <a href="https://github.com/Jinsa0">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;FastAPI+%26+Django+%7C+PostgreSQL;CS+Student+%40+Lviv+Polytechnic;Programming+Instructor+%26+Chess+Player" alt="Typing SVG" />
+  </a>
+</div>
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Akrix0&theme=radical&show_icons=true&hide_border=true&layout=compact" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Akrix0&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akrix0&hide_border=true&theme=radical" />
-</p>
+---
 
 ## 👨‍💻 About Me
 
-I am a fullstack web developer focused on building web applications using Django and modern frontend technologies.  
-I enjoy working on real-time systems, backend logic, and building practical projects that solve real problems.
-
-I am currently looking for freelance or junior developer opportunities.
-
----
-## 🚀 Projects
-
-### 🧠 **[Social Network](https://github.com/Akrix0/social-network)** (Main Project)
-**Full-featured social networking platform** with emphasis on real-time communication and community interaction.
-
-**Key features and advantages:**
-- Real-time private and group messaging using **WebSockets** (Django Channels)
-- Community boards with discussions, infinite scroll, and admin management
-- Posts with likes, comments, file attachments, tagging, and view counters
-- Real-time notifications for likes, comments, mentions, and interactions
-- User profiles, follow/friend system, and personalized feed (all posts or friends only)
-- Modern tech stack: Django + ASGI, Bootstrap 5, PostgreSQL support
-
-**Strong emphasis on performance, scalability, and real-time user experience.**
+- 🎓 Computer Science student at **Lviv Polytechnic National University** *(Distributed Information Systems & Technologies)*
+- 💻 Focused on **Python Backend Development** (**FastAPI**, **Django**, **PostgreSQL**) with hands-on **React & TypeScript** experience
+- 👨‍🏫 Programming Instructor (**JavaScript & C#**) — enjoy breaking down complex topics and designing clean architectures
+- 🎯 Currently leveling up in **Docker**, **pytest**, and production-ready REST APIs
 
 ---
 
-### 📋 **[Task Tracker](https://github.com/Akrix0/tasktracker)**
-**Powerful task management system** with dashboards and collaborative capabilities.
+## 🛠 Tech Stack
 
-**Key features and advantages:**
-- Creation and management of dashboards with the ability to add participants
-- Task organization using drag-and-drop lists (Kanban-style)
-- Full CRUD operations for tasks, deadlines, priorities, and statuses
-- Comment system for tasks
-- User-friendly interface with Bootstrap and responsive design
-
-**Excellent tool for personal productivity and small team collaboration.**
-
----
-
-### 🛒 **[Marketplace](https://github.com/Akrix0/Marketplace)**
-
-**Simple e-commerce prototype** built with Django for buying and selling products.
-
-**Key features and advantages:**
-- Product creation and management with multiple image uploads
-- Product browsing, search, and filtering
-- Shopping cart functionality
-- User accounts and profiles
-- Responsive design with Bootstrap 5
-
-**Lightweight and straightforward marketplace solution focused on core e-commerce features.**
-
----
-
-### 🔄 **[Format Changer](https://github.com/Akrix0/format_changer)**
-**Web-based file conversion platform** supporting multiple categories of file formats through a clean and intuitive interface.
-
-**Key features and advantages:**
-- Conversion between document, image, audio, video, and data file formats
-- Organized converters grouped by category for easy navigation
-- Modern responsive interface built with FastAPI, Jinja2, HTML, CSS, and JavaScript
-- Extensible architecture that makes adding new conversion formats straightforward
-- Clean project structure with reusable templates and modular backend logic
-
-**Demonstrates backend architecture, file handling, and scalable design for multi-format conversion services.**
-
----
-
-### 🔗 **[URL Shortener](https://github.com/Akrix0/url_shortener)**
-**Fullstack URL shortening service** with authentication and analytics.
-
-**Key features and advantages:**
-- User registration and authentication (JWT)
-- Creation of short links and management of personal links
-- Basic click analytics and statistics
-- Clean separation: **Django REST Framework** (backend) + **React + TypeScript** (frontend)
-- Modern development experience with Vite
-
-**Well-structured project demonstrating fullstack integration and API-first approach.**
-
----
-
-## 🧰 Tech Stack
-
-### Backend
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40"/>
-  <img src="https://nodejs.org/static/images/logo.svg" width="40"/>
-</p>
-
-### Frontend
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
-</p>
-
-### Database
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40"/>
-</p>
-
-### Tools
-<p>
-  <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg" width="40"/>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,fastapi,django,postgres,sqlite,ts,js,react,tailwind,html,css,git,github,docker,cpp,cs&perline=8&theme=dark" alt="Tech Stack" />
+  </a>
 </p>
 
 ---
 
-## 📌 Currently Learning
-- React
-- C++
+## 🚀 Featured Projects
+
+- **[Universal Discography & Rating Tracker](https://github.com/Jinsa0/discography-rating-tracker)** — Full-featured web app (`React`, `TypeScript`, `Express`, `Turso/libSQL`, `PWA`) for tracking artist discographies, rating releases, and keeping encrypted notes. **[Live Demo](https://discography-rating-tracker.onrender.com/)**
+- **[Social Network](https://github.com/Jinsa0/social-network)** — Django-based social platform with posts, communities, and real-time messaging powered by `ASGI` & `WebSockets`.
+- **[Task Manager](https://github.com/Jinsa0/tasktracker)** — Trello-inspired task management web app built with `Django (CBV)`, featuring boards, drag-and-drop task statuses, and comments.
 
 ---
 
-## 📫 Contact
-- <a href="mailto:akrix000@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="16" alt="Gmail"/></a> [akrix000@gmail.com](mailto:akrix000@gmail.com)
-- <a href="https://t.me/Akrix_0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="16" alt="Telegram"/></a> [@Akrix_0](https://t.me/Akrix_0)
+## 📊 GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jinsa0/Jinsa0/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jinsa0/Jinsa0/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Jinsa0/Jinsa0/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
+## 🎧 Beyond Code & Connect
+
+<p align="center">
+  <a href="https://www.chess.com/member/Jinsa0">
+    <img src="https://img.shields.io/badge/Chess.com-Jinsa0-769656?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com" />
+  </a>
+  <a href="https://open.spotify.com/user/315tmy3njv56rtvylnoaeok4gkam">
+    <img src="https://img.shields.io/badge/Spotify-Profile-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+  </a>
+  <!-- Replace with your real links
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  -->
+  <a href="mailto:akrix000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-7AA2F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/315tmy3njv56rtvylnoaeok4gkam">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315tmy3njv56rtvylnoaeok4gkam&cover_image=true&theme=novatorem&show_offline=false&background_color=1a1b26&interchange=false" alt="Spotify Now Playing" />
+  </a>
+</p>
+
