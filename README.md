@@ -66,3 +66,9 @@
     <img src="https://img.shields.io/badge/Email-akrix000@gmail.com-7AA2F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/315tmy3njv56rtvylnoaeok4gkam">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315tmy3njv56rtvylnoaeok4gkam&cover_image=true&theme=novatorem&show_offline=false&background_color=1a1b26&interchange=false" alt="Spotify Now Playing" />
+  </a>
+</p>
