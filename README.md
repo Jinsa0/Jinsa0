@@ -28,9 +28,9 @@
 
 ## Featured Projects
 
-- **[Universal Discography & Rating Tracker](https://github.com/Jinsa0/discography-rating-tracker)** — Full-featured web app (`React`, `TypeScript`, `Express`, `Turso/libSQL`, `PWA`) for tracking artist discographies, rating releases, and keeping encrypted notes. **[Live Demo](https://discography-rating-tracker.onrender.com/)**
 - **[Social Network](https://github.com/Jinsa0/social-network)** — Django-based social platform with posts, communities, and real-time messaging powered by `ASGI` & `WebSockets`.
 - **[Task Manager](https://github.com/Jinsa0/tasktracker)** — Trello-inspired task management web app built with `Django (CBV)`, featuring boards, drag-and-drop task statuses, and comments.
+- **[Universal Discography & Rating Tracker](https://github.com/Jinsa0/discography-rating-tracker)** *(AI-assisted personal product)* — Live PWA (`React`, `TypeScript`, `Express`, `Turso/libSQL`) for tracking artist discographies and rating releases; product concept, feature design, testing & deployment by me. **[Live Demo](https://discography-rating-tracker.onrender.com/)**
 
 ---
 
